@@ -1,6 +1,6 @@
 # Simple single-stage build — fine for an MVP; revisit multi-stage only if image size
 # or build time actually becomes a problem, not preemptively.
-FROM node:20-slim
+FROM node:25-slim
 
 WORKDIR /app
 
